@@ -1,7 +1,4 @@
 #  OOP + SOLID Quick Notes
-
-This is a small collection of concepts I like to keep handy while studying Object-Oriented Programming and design principles.
-
 ---
 
 ##  Objects & Classes (Basic Idea First)
